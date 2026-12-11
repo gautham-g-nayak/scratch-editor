@@ -2,6 +2,8 @@
 
 A visual block-based code editor inspired by MIT Scratch, built with React, TypeScript, Vite, and TailwindCSS.
 
+**Live Demo:** https://scratch-editor-gautham.netlify.app/
+
 ## Features
 
 - **Blocks:**
